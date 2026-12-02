@@ -159,7 +159,7 @@ For new books, adding popularity to text similarity beats both alone. TF-IDF mis
 |---|---|
 | Evelina Haite | Repository; metadata cleaning; TF-IDF and SBERT embeddings; MinHash LSH duplicate detection |
 | Ana Rita Ferreira | Data exploration and filtering scenarios; SBERT description similarity, used in the combined graph |
-| Yuktha [surname] | Cold-start evaluation: new-vs-established split, baselines, SBERT + popularity, random-hyperplane LSH |
+| Yuktha Dabke | Cold-start evaluation: new-vs-established split, baselines, SBERT + popularity, random-hyperplane LSH |
 | Vishwaa [surname] | Data inspection; graph construction, weighting, disparity filter, Louvain and spectral clustering, description-similarity graph on the full catalogue, community recommender and evaluation |
 | [member] | [sentiment analysis] |
 
